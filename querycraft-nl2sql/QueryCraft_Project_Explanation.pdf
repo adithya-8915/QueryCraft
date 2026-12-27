@@ -1,0 +1,336 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+5 0 obj
+<< /Length 6953 >>
+stream
+q 0.130 0.130 0.360 rg 46.00 687.89 503.28 106.00 re f Q
+q 0.060 0.720 0.500 rg 46.00 687.89 6.00 106.00 re f Q
+BT /F2 8.0 Tf 0.650 0.710 0.990 rg 1 0 0 1 64.00 771.89 Tm (PROJECT EXPLANATION & INTERVIEW GUIDE) Tj ET
+BT /F2 20.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.00 747.89 Tm (QueryCraft NL2SQL) Tj ET
+BT /F1 9.8 Tf 0.880 0.910 0.970 rg 1 0 0 1 64.00 729.89 Tm (Explainable Natural Language-to-SQL Workbench with 'Why-Not?' Record Debugging &) Tj ET
+BT /F1 9.8 Tf 0.880 0.910 0.970 rg 1 0 0 1 64.00 716.89 Tm (What-If Sliders) Tj ET
+q 0.240 0.250 0.520 rg 0.450 0.480 0.780 RG 0.60 w 64.00 697.89 95.00 15.00 re B Q
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 71.00 702.39 Tm (FastAPI + Python 3) Tj ET
+q 0.240 0.250 0.520 rg 0.450 0.480 0.780 RG 0.60 w 165.00 697.89 86.00 15.00 re B Q
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 172.00 702.39 Tm (SQLite Read-Only) Tj ET
+q 0.240 0.250 0.520 rg 0.450 0.480 0.780 RG 0.60 w 257.00 697.89 77.00 15.00 re B Q
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 264.00 702.39 Tm (BFS Join Graph) Tj ET
+q 0.240 0.250 0.520 rg 0.450 0.480 0.780 RG 0.60 w 340.00 697.89 77.00 15.00 re B Q
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 347.00 702.39 Tm (Why-Not? X-Ray) Tj ET
+q 0.240 0.250 0.520 rg 0.450 0.480 0.780 RG 0.60 w 423.00 697.89 72.50 15.00 re B Q
+BT /F2 7.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 430.00 702.39 Tm (Offline Ready) Tj ET
+BT /F2 13.0 Tf 0.130 0.130 0.380 rg 1 0 0 1 46.00 665.89 Tm (1. Executive Summary & Problem Statement) Tj ET
+q 0.780 0.820 0.900 RG 1.10 w 46.00 659.89 m 549.28 659.89 l S Q
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 645.89 Tm (QueryCraft NL2SQL translates plain-English business questions into safe, executable multi-table SQL) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 632.39 Tm (queries. Unlike conventional NL2SQL wrappers that behave as opaque black boxes, QueryCraft makes) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 618.89 Tm (every query transparent, statistically grounded, and counterfactually debuggable.) Tj ET
+q 0.930 0.990 0.960 rg 0.800 0.840 0.920 RG 0.70 w 46.00 463.39 503.28 138.00 re B Q
+q 0.060 0.720 0.500 rg 46.00 463.39 4.50 138.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 585.39 Tm (Why Standard NL2SQL Tools Fall Short vs. QueryCraft) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 570.39 Tm (1. Black-Box Trust Gap -> Solved via interactive Phrase-to-Clause Provenance and) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 557.39 Tm (Plain-English Audit.) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 544.39 Tm (2. Arbitrary Fuzzy Terms -> Solved via Quantile-Calibrated Predicates \(P25/P75 of) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 531.39 Tm (live column data\).) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 518.39 Tm (3. Missing-Row Blindness -> Solved via 'Why-Not?' Counterfactual Provenance &) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 505.39 Tm (1-Click Relaxations.) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 492.39 Tm (4. API Lock-In & SQL Injection -> Solved via 100% offline BFS parser + Read-Only AST) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 479.39 Tm (Guardrail.) Tj ET
+BT /F2 13.0 Tf 0.130 0.130 0.380 rg 1 0 0 1 46.00 447.39 Tm (2. Technology Stack & Architecture Modules) Tj ET
+q 0.780 0.820 0.900 RG 1.10 w 46.00 441.39 m 549.28 441.39 l S Q
+q 0.910 0.930 0.970 rg 0.760 0.800 0.880 RG 0.70 w 46.00 405.39 503.28 22.00 re B Q
+BT /F2 8.8 Tf 0.100 0.140 0.240 rg 1 0 0 1 52.00 412.89 Tm (Module) Tj ET
+BT /F2 8.8 Tf 0.100 0.140 0.240 rg 1 0 0 1 147.00 412.89 Tm (File\(s\)) Tj ET
+BT /F2 8.8 Tf 0.100 0.140 0.240 rg 1 0 0 1 292.00 412.89 Tm (Core Engineering Responsibility) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 374.39 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 392.39 Tm (Backend API) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 147.00 392.39 Tm (app.py) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 392.39 Tm (FastAPI REST API, multi-CSV/SQLite upload, static) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 381.19 Tm (studio serving, ZIP packaging, auto-browser launch.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 343.39 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 361.39 Tm (Schema & Graph) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 147.00 361.39 Tm (engine/schema_inspector.py) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 361.39 Tm (SQLite PRAGMA introspection, explicit & inferred FK) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 350.19 Tm (graph, P25/median/P75/P90 quantile profiling.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 300.89 503.28 42.50 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 330.39 Tm (NL2SQL Engine) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 147.00 330.39 Tm (engine/nl2sql.py) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 330.39 Tm (Entity/value grounding, quantile calibration, BFS) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 319.19 Tm (join synthesis, provenance spans, follow-up) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 307.99 Tm (refinement.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 258.39 503.28 42.50 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 287.89 Tm (Unique Feature) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 147.00 287.89 Tm (engine/why_not.py) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 287.89 Tm (Near-miss ranker, 4-stage predicate X-Ray) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 276.69 Tm (\(JOIN/WHERE/HAVING/LIMIT\), minimal relaxations,) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 265.49 Tm (What-If diffs.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 227.39 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 245.39 Tm (Safety Guardrail) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 147.00 245.39 Tm (engine/safety.py) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 245.39 Tm (Single-statement read-only AST check, keyword) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 234.19 Tm (blocker, mode=ro URI, EXPLAIN QUERY PLAN analyzer.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 196.39 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 214.39 Tm (Frontend Studio) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 147.00 214.39 Tm (static/index.html, app.js) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 214.39 Tm (Zero-build dark studio UI: SVG FK graph, provenance) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 292.00 203.19 Tm (strip, auto-charts, Why-Not X-Ray, What-If sliders.) Tj ET
+BT /F1 8.0 Tf 0.45 0.50 0.60 rg 1 0 0 1 46.00 26.00 Tm (QueryCraft NL2SQL  |  Project Explanation & Interview Guide  |  Page 1 of 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7633 >>
+stream
+BT /F2 13.0 Tf 0.130 0.130 0.380 rg 1 0 0 1 46.00 787.89 Tm (3. System Architecture & 6-Stage Query Pipeline) Tj ET
+q 0.780 0.820 0.900 RG 1.10 w 46.00 781.89 m 549.28 781.89 l S Q
+q 0.980 0.990 1.000 rg 0.780 0.820 0.900 RG 0.80 w 46.00 635.89 503.28 132.00 re B Q
+q 0.930 0.950 1.000 rg 0.310 0.270 0.900 RG 1.10 w 56.00 713.89 88.00 42.00 re B Q
+BT /F2 8.4 Tf 0.100 0.130 0.240 rg 1 0 0 1 63.00 738.89 Tm (1. NL Prompt) Tj ET
+BT /F1 7.6 Tf 0.300 0.350 0.450 rg 1 0 0 1 63.00 724.89 Tm (English query) Tj ET
+q 0.310 0.270 0.900 RG 1.20 w 144.00 734.89 m 156.00 734.89 l S Q
+q 0.920 0.990 0.960 rg 0.020 0.590 0.410 RG 1.10 w 156.00 713.89 92.00 42.00 re B Q
+BT /F2 8.4 Tf 0.100 0.130 0.240 rg 1 0 0 1 163.00 738.89 Tm (2. Profiler) Tj ET
+BT /F1 7.6 Tf 0.300 0.350 0.450 rg 1 0 0 1 163.00 724.89 Tm (P25/P75 + FKs) Tj ET
+q 0.310 0.270 0.900 RG 1.20 w 248.00 734.89 m 260.00 734.89 l S Q
+q 0.930 0.950 1.000 rg 0.310 0.270 0.900 RG 1.10 w 260.00 713.89 94.00 42.00 re B Q
+BT /F2 8.4 Tf 0.100 0.130 0.240 rg 1 0 0 1 267.00 738.89 Tm (3. NL2SQL) Tj ET
+BT /F1 7.6 Tf 0.300 0.350 0.450 rg 1 0 0 1 267.00 724.89 Tm (BFS Join + Spec) Tj ET
+q 0.310 0.270 0.900 RG 1.20 w 354.00 734.89 m 366.00 734.89 l S Q
+q 1.000 0.970 0.900 rg 0.850 0.470 0.020 RG 1.10 w 366.00 713.89 88.00 42.00 re B Q
+BT /F2 8.4 Tf 0.100 0.130 0.240 rg 1 0 0 1 373.00 738.89 Tm (4. Guardrail) Tj ET
+BT /F1 7.6 Tf 0.300 0.350 0.450 rg 1 0 0 1 373.00 724.89 Tm (AST + EXPLAIN) Tj ET
+q 0.310 0.270 0.900 RG 1.20 w 454.00 734.89 m 466.00 734.89 l S Q
+q 0.940 0.960 0.980 rg 0.200 0.250 0.350 RG 1.10 w 466.00 713.89 73.00 42.00 re B Q
+BT /F2 8.4 Tf 0.100 0.130 0.240 rg 1 0 0 1 473.00 738.89 Tm (5. SQLite) Tj ET
+BT /F1 7.6 Tf 0.300 0.350 0.450 rg 1 0 0 1 473.00 724.89 Tm (Read-Only RO) Tj ET
+q 0.310 0.270 0.900 RG 1.20 w 502.00 713.89 m 502.00 691.89 l S Q
+q 0.950 0.940 1.000 rg 0.390 0.400 0.950 RG 1.10 w 56.00 645.89 483.28 46.00 re B Q
+BT /F2 9.2 Tf 0.190 0.180 0.510 rg 1 0 0 1 66.00 675.89 Tm (6. Glass-Box Explainability & Counterfactual Layer) Tj ET
+BT /F1 8.3 Tf 0.150 0.190 0.290 rg 1 0 0 1 66.00 657.89 Tm (Phrase-to-Clause Provenance   |   Why-Not? 4-Stage Row X-Ray   |   Live What-If Diff Sliders) Tj ET
+BT /F2 10.8 Tf 0.220 0.220 0.550 rg 1 0 0 1 46.00 621.89 Tm (End-to-End Walkthrough Example) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 607.89 Tm (Prompt: 'Show top 5 customers by total spending in 2025' on the Retail Store database:) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 590.39 Tm (* Stage 1 \(Grounding\):) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 167.10 590.39 Tm ( Identifies anchor table 'customers', metric synonym 'spending ->) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 577.19 Tm (orders.total_amount', aggregation SUM, date filter 'in 2025 -> BETWEEN 2025-01-01 AND) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 563.99 Tm (2025-12-31' \(prioritizing transaction date orders.order_date over customers.signup_date\),) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 550.79 Tm (and LIMIT 5.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 535.09 Tm (* Stage 2 \(BFS Join Synthesis\):) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 212.55 535.09 Tm ( Traverses the SchemaGraph via Breadth-First Search to link) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 521.89 Tm (customers.customer_id = orders.customer_id while avoiding SQL reserved words as table) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 508.69 Tm (aliases.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 492.99 Tm (* Stage 3 \(StructuredSpec & Provenance\):) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 258.00 492.99 Tm ( Produces formatted SQL alongside a StructuredSpec) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 479.79 Tm (JSON object, token-level provenance spans, a Reverse-English Audit sentence, and What-If) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 466.59 Tm (slider metadata.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 450.89 Tm (* Stage 4 \(AST Safety Guardrail\):) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 222.65 450.89 Tm ( Strips comments/string literals, verifies single leading) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 437.69 Tm (SELECT statement, rejects DDL/DML/PRAGMA tokens, and runs EXPLAIN QUERY PLAN.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 421.99 Tm (* Stage 5 \(Read-Only Execution\):) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 217.60 421.99 Tm ( Executes against SQLite in mode=ro URI mode, renders the) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 408.79 Tm (data table and automatic SVG bar chart, and measures latency.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 393.09 Tm (* Stage 6 \(Why-Not? & What-If\):) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 212.55 393.09 Tm ( Discovers the remaining 25 excluded customers, ranks top 5) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 379.89 Tm (near-misses \(e.g., Rank #6 missed Top 5 by 1 spot\), and exposes the Top-N slider.) Tj ET
+BT /F2 13.0 Tf 0.130 0.130 0.380 rg 1 0 0 1 46.00 358.19 Tm (4. Signature Unique Feature: 'Why-Not?' Counterfactual Engine) Tj ET
+q 0.780 0.820 0.900 RG 1.10 w 46.00 352.19 m 549.28 352.19 l S Q
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 338.19 Tm (Inspired by database provenance research \(SIGMOD/VLDB Why-Not queries\), QueryCraft answers the) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 324.69 Tm (question every analyst asks when an expected record is missing: 'Why was X excluded, and what) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 311.19 Tm (minimal change brings it into the result?') Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 293.69 Tm (* 1. Auto-Discovered Near-Misses:) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 222.65 293.69 Tm ( Evaluates excluded records and ranks the closest) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 280.49 Tm (candidates using: near_miss_score = 0.60 * pass_ratio + 0.40 *) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 267.29 Tm (avg\(proximity_to_threshold\).) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 251.59 Tm (* 2. 4-Stage Independent Predicate X-Ray:) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 263.05 251.59 Tm ( Tests \(a\) JOIN survivability, \(b\) each WHERE) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 238.39 Tm (condition independently, \(c\) aggregate HAVING values and shortfalls, and \(d\) exact rank) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 225.19 Tm (vs. LIMIT cutoff.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 209.49 Tm (* 3. 1-Click Minimal Counterfactual Relaxation:) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 293.35 209.49 Tm ( Computes the smallest numeric threshold or) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 196.29 Tm (LIMIT adjustment required to include the inspected record, letting users preview the) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 183.09 Tm (updated table immediately.) Tj ET
+BT /F2 9.6 Tf 0.130 0.160 0.340 rg 1 0 0 1 56.00 167.39 Tm (* 4. Live What-If Sensitivity Sandbox:) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 247.90 167.39 Tm ( Turns numeric thresholds and LIMIT clauses into) Tj ET
+BT /F1 9.6 Tf 0.120 0.160 0.240 rg 1 0 0 1 64.00 154.19 Tm (interactive sliders that stream real-time +Added \(green\) and -Removed \(red\) row diffs.) Tj ET
+BT /F1 8.0 Tf 0.45 0.50 0.60 rg 1 0 0 1 46.00 26.00 Tm (QueryCraft NL2SQL  |  Project Explanation & Interview Guide  |  Page 2 of 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 7351 >>
+stream
+BT /F2 13.0 Tf 0.130 0.130 0.380 rg 1 0 0 1 46.00 787.89 Tm (5. Quantile Calibration, BFS Joins & Security Details) Tj ET
+q 0.780 0.820 0.900 RG 1.10 w 46.00 781.89 m 549.28 781.89 l S Q
+q 1.000 0.980 0.930 rg 0.800 0.840 0.920 RG 0.70 w 46.00 642.89 503.28 125.00 re B Q
+q 0.850 0.470 0.020 rg 46.00 642.89 4.50 125.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 751.89 Tm (Quantile-Calibrated Fuzzy Predicates \(No Hardcoded Magic Numbers\)) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 736.89 Tm (Subjective adjectives dynamically adapt to each dataset's empirical distribution:) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 723.89 Tm (- 'expensive' / 'premium' / 'high-value' / 'senior' / 'honor roll'  ->  >= P75 \(75th) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 710.89 Tm (percentile\)) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 697.89 Tm (- 'cheap' / 'affordable' / 'budget' / 'low stock'  ->  <= P25 \(25th percentile\)) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 684.89 Tm (Example: In Retail Store Products, 'expensive Electronics' automatically calibrates) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 671.89 Tm (to price >= P75, records that rationale in the provenance tooltip, and exposes a) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 658.89 Tm (What-If price slider.) Tj ET
+BT /F2 10.8 Tf 0.220 0.220 0.550 rg 1 0 0 1 46.00 630.89 Tm (REST API Endpoints Reference) Tj ET
+q 0.910 0.930 0.970 rg 0.760 0.800 0.880 RG 0.70 w 46.00 594.89 503.28 22.00 re B Q
+BT /F2 8.8 Tf 0.100 0.140 0.240 rg 1 0 0 1 52.00 602.39 Tm (Endpoint) Tj ET
+BT /F2 8.8 Tf 0.100 0.140 0.240 rg 1 0 0 1 187.00 602.39 Tm (Method) Tj ET
+BT /F2 8.8 Tf 0.100 0.140 0.240 rg 1 0 0 1 242.00 602.39 Tm (Description) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 563.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 581.89 Tm (/api/databases) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 581.89 Tm (GET) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 581.89 Tm (Lists the 3 built-in databases \(E-Commerce, Hospital,) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 570.69 Tm (University\) + uploaded datasets.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 532.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 550.89 Tm (/api/schema/{db_id}) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 550.89 Tm (GET) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 550.89 Tm (Returns full table profiles, column quantiles, FK graph) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 539.69 Tm (edges, and starter prompts.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 501.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 519.89 Tm (/api/nl2sql) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 519.89 Tm (POST) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 519.89 Tm (Converts NL prompt -> SQL, runs AST safety check, executes) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 508.69 Tm (query, and finds near-misses.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 481.89 503.28 20.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 488.89 Tm (/api/execute) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 488.89 Tm (POST) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 488.89 Tm (Validates and runs custom SQL edited directly by the user.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 450.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 468.89 Tm (/api/why-not) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 468.89 Tm (POST) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 468.89 Tm (Runs the 4-stage counterfactual X-Ray and relaxation finder) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 457.69 Tm (for an excluded record.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 419.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 437.89 Tm (/api/what-if) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 437.89 Tm (POST) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 437.89 Tm (Applies slider overrides to StructuredSpec and returns +Added) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 426.69 Tm (/ -Removed row diffs.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 388.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 406.89 Tm (/api/upload) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 406.89 Tm (POST) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 406.89 Tm (Imports multiple .csv files \(auto-linked by ID columns\) or a) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 395.69 Tm (.db/.sqlite file.) Tj ET
+q 1.000 1.000 1.000 rg 0.800 0.840 0.900 RG 0.60 w 46.00 357.89 503.28 31.00 re B Q
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 52.00 375.89 Tm (/api/download-project) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 187.00 375.89 Tm (GET) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 375.89 Tm (Streams a downloadable ZIP bundle of the complete runnable) Tj ET
+BT /F1 8.6 Tf 0.140 0.180 0.260 rg 1 0 0 1 242.00 364.69 Tm (application.) Tj ET
+BT /F2 10.8 Tf 0.220 0.220 0.550 rg 1 0 0 1 46.00 347.89 Tm (Project Directory Layout) Tj ET
+q 0.070 0.100 0.180 rg 46.00 173.49 503.28 160.40 re f Q
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 319.89 Tm (querycraft-nl2sql/) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 307.69 Tm (|-- app.py                         # FastAPI app, REST endpoints & auto-browser launcher) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 295.49 Tm (|-- Launch_QueryCraft.bat          # Windows 1-click dependency check & startup script) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 283.29 Tm (|-- requirements.txt               # fastapi, uvicorn, pydantic, pandas) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 271.09 Tm (|-- engine/) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 258.89 Tm (|   |-- sample_dbs.py              # Seeders for Retail Store, City Clinic & College DBs) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 246.69 Tm (|   |-- schema_inspector.py        # Quantile profiler, value index & BFS join graph) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 234.49 Tm (|   |-- nl2sql.py                  # Hybrid NL2SQL parser, provenance & What-If extractor) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 222.29 Tm (|   |-- why_not.py                 # Near-miss ranker, 4-stage X-Ray & What-If diff engine) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 210.09 Tm (|   +-- safety.py                  # AST read-only guardrail & EXPLAIN QUERY PLAN analyzer) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 197.89 Tm (|-- static/                        # Clean light-mode HTML/CSS/JS workbench) Tj ET
+BT /F3 8.4 Tf 0.860 0.910 0.980 rg 1 0 0 1 56.00 185.69 Tm (+-- tests/test_engine.py           # Automated unit & integration test suite \(7/7 passing\)) Tj ET
+BT /F1 8.0 Tf 0.45 0.50 0.60 rg 1 0 0 1 46.00 26.00 Tm (QueryCraft NL2SQL  |  Project Explanation & Interview Guide  |  Page 3 of 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 6546 >>
+stream
+BT /F2 13.0 Tf 0.130 0.130 0.380 rg 1 0 0 1 46.00 787.89 Tm (6. Resume Bullets, Pitch & Interview Q&A Kit) Tj ET
+q 0.780 0.820 0.900 RG 1.10 w 46.00 781.89 m 549.28 781.89 l S Q
+q 0.940 0.950 1.000 rg 0.800 0.840 0.920 RG 0.70 w 46.00 616.89 503.28 151.00 re B Q
+q 0.310 0.270 0.900 rg 46.00 616.89 4.50 151.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 751.89 Tm (ATS-Friendly Resume Bullet Points \(Copy Directly\)) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 736.89 Tm (- Engineered QueryCraft NL2SQL, an explainable Natural Language-to-SQL platform) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 723.89 Tm (\(Python, FastAPI, SQLite, JS/SVG\) with a BFS schema-graph join synthesizer and) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 710.89 Tm (quantile-calibrated fuzzy predicates \(P25/P75\).) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 697.89 Tm (- Designed a novel 'Why-Not?' Counterfactual Provenance Engine that auto-ranks near-) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 684.89 Tm (miss excluded records, diagnoses per-predicate JOIN/WHERE/HAVING/LIMIT failures, and) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 671.89 Tm (computes 1-click minimal query relaxations.) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 658.89 Tm (- Built an interactive What-If Sensitivity Sandbox with live +Added/-Removed row) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 645.89 Tm (diffs, phrase-to-clause provenance highlighting, multi-CSV-to-SQLite ingestion, and) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 632.89 Tm (a read-only AST SQL guardrail with EXPLAIN QUERY PLAN.) Tj ET
+BT /F2 10.8 Tf 0.220 0.220 0.550 rg 1 0 0 1 46.00 604.89 Tm (30-Second Elevator Pitch) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 590.89 Tm ("I built QueryCraft, an explainable Natural Language-to-SQL analytics studio. Unlike typical NL2SQL) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 577.39 Tm (demos that wrap an LLM as a black box, QueryCraft pairs a BFS schema-graph join synthesizer and) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 563.89 Tm (quantile-calibrated filters with a unique 'Why-Not?' Counterfactual Debugger. Whenever a record is) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 550.39 Tm (missing from results, you can inspect the exact JOIN, WHERE, HAVING, or LIMIT rule that excluded it,) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 536.89 Tm (adjust live What-If sliders with row-level diffs, and apply a minimal relaxation in one click -- all) Tj ET
+BT /F1 9.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 46.00 523.39 Tm (inside a read-only SQLite sandbox.") Tj ET
+BT /F2 10.8 Tf 0.220 0.220 0.550 rg 1 0 0 1 46.00 503.89 Tm (Top Technical Interview Questions & Strong Answers) Tj ET
+q 0.970 0.980 0.990 rg 0.800 0.840 0.920 RG 0.70 w 46.00 390.89 503.28 99.00 re B Q
+q 0.200 0.250 0.450 rg 46.00 390.89 4.50 99.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 473.89 Tm (Q1: How is this different from just calling an OpenAI/Gemini API?) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 458.89 Tm (QueryCraft solves explainability, provenance, and safety independently of any LLM.) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 445.89 Tm (It works 100% offline via schema-graph BFS joins and quantile calibration, and) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 432.89 Tm (layers Phrase-to-Clause Provenance, Why-Not Counterfactual X-Ray, and AST read-only) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 419.89 Tm (guardrails on top. Even in optional LLM mode, every generated query goes through the) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 406.89 Tm (exact same safety and counterfactual pipeline.) Tj ET
+q 0.970 0.980 0.990 rg 0.800 0.840 0.920 RG 0.70 w 46.00 281.89 503.28 99.00 re B Q
+q 0.200 0.250 0.450 rg 46.00 281.89 4.50 99.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 364.89 Tm (Q2: How does the Why-Not? engine evaluate why a row was excluded?) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 349.89 Tm (Using the query's StructuredSpec, diagnose_why_not\(\) isolates the entity's primary) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 336.89 Tm (key on the anchor table and runs four independent probes: JOIN survivability, each) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 323.89 Tm (WHERE predicate individually, HAVING aggregates with exact shortfall math, and un-) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 310.89 Tm (limited ranking to detect LIMIT cutoffs. From any failed numeric or rank check, it) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 297.89 Tm (derives a minimal relaxation.) Tj ET
+q 0.970 0.980 0.990 rg 0.800 0.840 0.920 RG 0.70 w 46.00 185.89 503.28 86.00 re B Q
+q 0.200 0.250 0.450 rg 46.00 185.89 4.50 86.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 255.89 Tm (Q3: How do you handle multi-table joins on uploaded CSV files?) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 240.89 Tm (Pandas ingests each CSV into a SQLite table, and schema_inspector.py detects both) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 227.89 Tm (explicit foreign keys and implicit ID matches across tables.) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 214.89 Tm (SchemaGraph.connect_tables\(\) then runs Breadth-First Search to synthesize the) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 201.89 Tm (minimal connected join tree.) Tj ET
+q 0.970 0.980 0.990 rg 0.800 0.840 0.920 RG 0.70 w 46.00 89.89 503.28 86.00 re B Q
+q 0.200 0.250 0.450 rg 46.00 89.89 4.50 86.00 re f Q
+BT /F2 10.2 Tf 0.120 0.140 0.320 rg 1 0 0 1 58.00 159.89 Tm (Q4: How do you guarantee user or generated SQL cannot mutate the database?) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 144.89 Tm (Defense in depth: \(1\) validate_readonly_sql\(\) strips comments/literals, blocks) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 131.89 Tm (multi-statement semicolons, enforces leading SELECT/WITH, and blocks 18 write/DDL) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 118.89 Tm (keywords; \(2\) EXPLAIN QUERY PLAN verifies syntax; and \(3\) SQLite connections open) Tj ET
+BT /F1 9.4 Tf 0.120 0.160 0.240 rg 1 0 0 1 58.00 105.89 Tm (with file:...?mode=ro URI mode.) Tj ET
+BT /F1 8.0 Tf 0.45 0.50 0.60 rg 1 0 0 1 46.00 26.00 Tm (QueryCraft NL2SQL  |  Project Explanation & Interview Guide  |  Page 4 of 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000228 00000 n 
+0000000305 00000 n 
+0000007310 00000 n 
+0000007462 00000 n 
+0000015147 00000 n 
+0000015299 00000 n 
+0000022702 00000 n 
+0000022855 00000 n 
+0000029454 00000 n 
+0000029608 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+29658
+%%EOF

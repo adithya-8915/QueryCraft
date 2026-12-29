@@ -2,7 +2,7 @@
 
 Convert plain-English questions into safe, verified SQLite queries — with interactive ER diagrams, automatic charts, Excel exports, persistent query history, SQL explanations, and a **"Why-Not?" Record Debugger** that explains why missing records were excluded.
 
-**Live Demo:** https://n2sql-713p.onrender.com/
+**Live Demo:**https://nat2sql.onrender.com/
 
 ---
 
